@@ -24,7 +24,7 @@ dependencies = [
     "grpcio==1.85.4",  # pin gRPC due to MacOS issues in 1.65
     "google-cloud-firestore==2.34.1",
     "uvicorn",
-    "httpx==0.28.1",
+    "httpx==0.29.0",
     "ruff==0.17.6",
     "pytest==9.2.0",
     "pytest-cov==7.1.0",

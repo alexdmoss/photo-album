@@ -383,7 +383,7 @@ wheels = [
 
 [[package]]
 name = "google-cloud-secret-manager"
-version = "2.33.0"
+version = "2.34.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "google-api-core", extra = ["grpc"] },
@@ -393,14 +393,14 @@ dependencies = [
     { name = "proto-plus" },
     { name = "protobuf" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/86/3c/8c1ec941d66597c43b65502fcc9019cd79881261cfde0014f4e0c920e6c2/google_cloud_secret_manager-2.33.0.tar.gz", hash = "sha256:d94deb78a4f12b7edc4978cb5a41c9f4b66d77662cfd5897ecf57a19a0b3e8fb", size = 350369, upload-time = "2026-12-03T19:48:52.94Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/a8/b5/e0860433aff0712e8763380ca614433d2cb76c4ed61be155039fb274de38/google_cloud_secret_manager-2.34.0.tar.gz", hash = "sha256:c984bc48ae7ccdb2d2529746223c12398996e63cbe510341f56389c9897e8120", size = 350289, upload-time = "2026-12-07T19:50:20.91Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/15/af/cbc99317372f8721024a9430ce125a4e89c0a555e2c131fff99849a2e179/google_cloud_secret_manager-2.33.0-py3-none-any.whl", hash = "sha256:70c5cd2fa17ca62521b9090237222a4c861688f30784ddb7c2ddbb8e728a3e2f", size = 284586, upload-time = "2026-12-03T19:48:22.52Z" },
+    { url = "https://files.pythonhosted.org/packages/b6/53/ac44dec8f1a99703dea676eb2bf4d559ba3df292a4606e05f67ee4fca16b/google_cloud_secret_manager-2.34.0-py3-none-any.whl", hash = "sha256:e6ef56ee1965e301822b8b873df947bdbcebeb4b99e7fd7f1576dd014f80b2f6", size = 284593, upload-time = "2026-12-07T19:49:49.677Z" },
 ]
 
 [[package]]
 name = "google-cloud-storage"
-version = "3.17.3"
+version = "3.18.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "google-api-core" },
@@ -410,9 +410,9 @@ dependencies = [
     { name = "google-resumable-media" },
     { name = "requests" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/16/a7/9a5b57ff1934f4a617462df49d38d62a25b846cc053cf69f3ad8a5cad2bd/google_cloud_storage-3.17.3.tar.gz", hash = "sha256:521afd82fe5e4b160fa1a884e3dad60fa3b557e9fe2068f2951e4f5b0a5e0603", size = 17372042, upload-time = "2026-12-04T02:00:56.742Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/7b/62/2a4e5ab1711bfa0b135722ee9d3d7f88d99c6b72efe6acf353db95d09794/google_cloud_storage-3.18.0.tar.gz", hash = "sha256:995c8becf762b7b97e689f88d847f19c2a68dac61d38d93d10837c944add01f5", size = 17372699, upload-time = "2026-12-08T07:55:02.547Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/43/39/ebbc46df3f75a27af3cb1009f4bc99b16bc9b8ce9a1f11195d15cdf98b6b/google_cloud_storage-3.17.3-py3-none-any.whl", hash = "sha256:33c18ec306f75c8e7f2e82b560849dd5d33bc5732ca2158531518fdcf8465ab9", size = 349397, upload-time = "2026-12-04T02:00:54.844Z" },
+    { url = "https://files.pythonhosted.org/packages/50/1f/3e400362258b259a9104ae71f8d51d0494011621f18bcc46ecbcf1de7f87/google_cloud_storage-3.18.0-py3-none-any.whl", hash = "sha256:db1e3978b83976d63a1185a35ec337961cd71f0588c008cc0ae6afab574a4173", size = 349678, upload-time = "2026-12-08T07:55:00.724Z" },
 ]
 
 [[package]]
@@ -720,8 +720,8 @@ requires-dist = [
     { name = "fastapi", specifier = "==0.165.2" },
     { name = "flake8", marker = "extra == 'dev'", specifier = "==7.5.0" },
     { name = "google-cloud-firestore", specifier = "==2.34.2" },
-    { name = "google-cloud-secret-manager", specifier = "==2.33.0" },
-    { name = "google-cloud-storage", specifier = "==3.17.3" },
+    { name = "google-cloud-secret-manager", specifier = "==2.34.0" },
+    { name = "google-cloud-storage", specifier = "==3.18.0" },
     { name = "google-crc32c" },
     { name = "grpcio", specifier = "==1.86.0" },
     { name = "httpx", specifier = "==0.29.0" },

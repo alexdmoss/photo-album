@@ -7,7 +7,7 @@ license = {text = "GNU GPLv3"}
 readme = "README.md"
 requires-python = "~=3.15.0"
 dependencies = [
-    "fastapi==0.168.0",
+    "fastapi==0.168.1",
     "pydantic-settings==2.16.4",
     "jinja2==3.1.6",
     "jinja2-fragments==1.12.0",
@@ -21,7 +21,7 @@ dependencies = [
     "authlib==1.9.11",
     "itsdangerous==2.2.0",
     "structlog==26.1.0",
-    "grpcio==1.86.0",  # pin gRPC due to MacOS issues in 1.65
+    "grpcio==1.86.1",  # pin gRPC due to MacOS issues in 1.65
     "google-cloud-firestore==2.34.3",
     "uvicorn",
     "httpx==0.29.0",

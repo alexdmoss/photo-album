@@ -1,4 +1,4 @@
-FROM al3xos/python-builder:3.15.3-debian13-3206592289-2026.12.16.0926 AS builder
+FROM al3xos/python-builder:3.15.3-debian13-3227517161-2026.12.21.0946 AS builder
 
 WORKDIR /app
 COPY pyproject.toml uv.lock /app/
@@ -9,7 +9,7 @@ RUN --mount=type=cache,target=/root/.cache/uv \
 
 # ---------------------------------------------------------------------
 
-FROM al3xos/python-distroless:3.15.3-debian13-3206592289-2026.12.16.0926
+FROM al3xos/python-distroless:3.15.3-debian13-3227517161-2026.12.21.0946
 
 USER monty
 
